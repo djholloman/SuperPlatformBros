@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Super Subcon Bros. 2 (HTML5 Tribute)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="hud">
+      <div class="hud-item">
+        <span class="label">CHAR</span>
+        <span id="hud-char">MARIO</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">HP</span>
+        <div id="hud-hearts">
+          <span class="heart full">♥</span>
+          <span class="heart full">♥</span>
+        </div>
+      </div>
+      <div class="hud-item">
+        <span class="label">CHERRIES</span>
+        <span id="hud-cherries">0 / 5</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">SCORE</span>
+        <span id="hud-score">000000</span>
+      </div>
+      <button id="btn-mute" aria-label="Toggle Sound">🔊</button>
+    </div>
+
+    <div id="canvas-wrap">
+      <canvas id="game" width="800" height="450"></canvas>
+
+      <!-- Character Select / Title Overlay -->
+      <div id="overlay-select" class="overlay active">
+        <h1>SUPER SUBCON 2</h1>
+        <p class="subtitle">CHOOSE YOUR HERO</p>
+        <div class="char-grid">
+          <button class="char-card selected" data-char="mario">
+            <div class="swatch mario-swatch"></div>
+            <strong>MARIO</strong>
+            <span>Balanced</span>
+          </button>
+          <button class="char-card" data-char="luigi">
+            <div class="swatch luigi-swatch"></div>
+            <strong>LUIGI</strong>
+            <span>High Flutter Jump</span>
+          </button>
+          <button class="char-card" data-char="peach">
+            <div class="swatch peach-swatch"></div>
+            <strong>PEACH</strong>
+            <span>Hover Float</span>
+          </button>
+          <button class="char-card" data-char="toad">
+            <div class="swatch toad-swatch"></div>
+            <strong>TOAD</strong>
+            <span>Fast Speed &amp; Pluck</span>
+          </button>
+        </div>
+        <button id="btn-start" class="primary-btn">ENTER DREAM WORLD</button>
+        <p class="controls-hint">
+          Mobile: Use on-screen D-Pad, <b>B</b> (Pluck/Throw/Run), <b>A</b> (Jump)<br/>
+          Desktop: Arrows/WASD, <b>Z / Shift</b> (Pluck/Throw), <b>X / Space</b> (Jump), <b>Down</b> (Charge Super Jump)
+        </p>
+      </div>
+
+      <!-- Win / Game Over Overlay -->
+      <div id="overlay-end" class="overlay">
+        <h1 id="end-title">STAGE CLEAR!</h1>
+        <p id="end-message">You defeated Birdo and entered the Hawkmouth gate!</p>
+        <p id="end-score">FINAL SCORE: 0</p>
+        <button id="btn-restart" class="primary-btn">PLAY AGAIN</button>
+      </div>
+    </div>
+
+    <!-- Mobile Touch Controls -->
+    <div id="touch-controls">
+      <div class="dpad">
+        <button class="pad-btn up" data-key="up" aria-label="Up">▲</button>
+        <button class="pad-btn left" data-key="left" aria-label="Left">◀</button>
+        <button class="pad-btn right" data-key="right" aria-label="Right">▶</button>
+        <button class="pad-btn down" data-key="down" aria-label="Down">▼</button>
+      </div>
+      <div class="action-buttons">
+        <button class="act-btn btn-b" data-key="b" aria-label="Pluck or Throw">
+          <span>B</span>
+          <small>PLUCK/THROW</small>
+        </button>
+        <button class="act-btn btn-a" data-key="a" aria-label="Jump">
+          <span>A</span>
+          <small>JUMP</small>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

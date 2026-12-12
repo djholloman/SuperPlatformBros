@@ -1,22 +1,20 @@
-# Super Subcon 2 (HTML5 Tribute Game)
+# Super Subcon 2 (5-World Edition)
 
-A mobile-friendly HTML5 Canvas platformer inspired by *Super Mario Bros. 2* (`Doki Doki Panic`), designed specifically to run smoothly on smartphone browsers via GitHub Pages.
+A mobile-first HTML5 Canvas platformer inspired by *Super Mario Bros. 2* (`Doki Doki Panic`), built with zero external dependencies for instant hosting on GitHub Pages.
+
+## 5 Playable Worlds & Bosses
+1. **World 1-1 — Subcon Grasslands:** Classic hills, Shy Guys, Snifits, and **Pink Birdo**.
+2. **World 2-1 — Sunlit Desert:** Sandstone pyramids, leaping Ninjis, and **Tryclyde** (triple-fireball boss).
+3. **World 3-1 — Sky Cascade:** High-altitude clouds, swooping Beezos, and **Red Birdo**.
+4. **World 4-1 — Frost Cavern:** Slippery ice physics, charging Flurries, and **Fryguy**.
+5. **World 5-1 — King Wart's Castle:** Castle ramparts, regrowing vegetable dispensers, and **King Wart** himself.
 
 ## Features
-- **4 Playable Heroes with Authentic Physics:**
-  - **Mario:** Balanced speed and jump height.
-  - **Luigi:** High, floaty jump.
-  - **Peach:** Midair hover float when holding **A / Jump**.
-  - **Toad:** Fastest running speed and instant vegetable/enemy plucking.
-- **Core SMB2 Mechanics:**
-  - **Pluck & Throw:** Stand over grass tufts and press **B** to pull up Turnips or Bob-ombs, carry them overhead, and throw them at enemies.
-  - **Ride & Lift Enemies:** Jump onto Shy Guys, Snifits, or Birdo's eggs safely, then press **B** to lift and throw them!
-  - **Crouch Super-Jump:** Hold **Down** until you glow yellow, then press **A** to launch high into the air.
-  - **Cherries & Starman:** Collect all 5 cherries in the stage to trigger temporary Starman invincibility and full health restoration.
-  - **Birdo Boss & Hawkmouth Gate:** Defeat Birdo with 3 hits to open the Hawkmouth exit gate.
+- **4 Playable Heroes:** Mario (balanced), Luigi (high flutter jump), Peach (midair hover float), and Toad (fastest run & pluck speed).
+- **Character Switching:** Switch heroes between any cleared world or jump straight into any of the 5 worlds from the title screen.
+- **Hidden Heart Sprouts:** Pink-tipped grass sprouts restore lost health when plucked.
 
 ## How to Host on GitHub Pages
-1. Create a new repository on GitHub (e.g., `super-subcon-2`).
-2. Upload `index.html`, `style.css`, and `game.js` to the root of the repository.
-3. Go to **Settings → Pages**, select the `main` branch (`/(root)`), and click **Save**.
-4. Open the published GitHub Pages URL on your phone's browser.
+1. Extract `super-subcon-2-5worlds.zip` and upload `index.html`, `style.css`, `game.js`, and `README.md` to the root of a GitHub repository.
+2. In **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/(root)`) and click **Save**.
+3. Open your GitHub Pages URL in your phone's browser.

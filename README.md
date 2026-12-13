@@ -1,6 +1,6 @@
 # Super Subcon Bros (5-World Edition)
 
-[LINK TO GAME](https://djholloman.github.io/SuperSubconBros/)
+[CLICK TO PLAY](https://djholloman.github.io/SuperSubconBros/)
 
 A mobile-first HTML5 Canvas platformer, built with zero external dependencies for instant hosting on GitHub Pages.
 

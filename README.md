@@ -2,7 +2,7 @@
 
 # [PLAY NOW](https://djholloman.github.io/SuperSubconBros/)
 
-A mobile-first HTML5 Canvas platformer, built with zero external dependencies for instant hosting on GitHub Pages.
+An HTML5 Canvas platformer, built with zero external dependencies for instant hosting on GitHub Pages.
 
 ## 5 Playable Worlds & Bosses
 1. **World 1-1 — Subcon Grasslands:** Classic hills, Shy Guys, Snifits, and **Pink Birdo**.

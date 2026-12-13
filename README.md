@@ -1,5 +1,7 @@
 # Super Subcon Bros (5-World Edition)
 
+[LINK TO GAME](https://djholloman.github.io/SuperSubconBros/)
+
 A mobile-first HTML5 Canvas platformer, built with zero external dependencies for instant hosting on GitHub Pages.
 
 ## 5 Playable Worlds & Bosses
@@ -13,8 +15,3 @@ A mobile-first HTML5 Canvas platformer, built with zero external dependencies fo
 - **4 Playable Heroes:** Mario (balanced), Luigi (high flutter jump), Peach (midair hover float), and Toad (fastest run & pluck speed).
 - **Character Switching:** Switch heroes between any cleared world or jump straight into any of the 5 worlds from the title screen.
 - **Hidden Heart Sprouts:** Pink-tipped grass sprouts restore lost health when plucked.
-
-## How to Host on GitHub Pages
-1. Extract `super-subcon-2-5worlds.zip` and upload `index.html`, `style.css`, `game.js`, and `README.md` to the root of a GitHub repository.
-2. In **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/(root)`) and click **Save**.
-3. Open your GitHub Pages URL in your phone's browser.

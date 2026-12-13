@@ -1,4 +1,4 @@
-# Super Subcon 2 (5-World Edition)
+# Super Subcon Bros (5-World Edition)
 
 A mobile-first HTML5 Canvas platformer inspired by *Super Mario Bros. 2* (`Doki Doki Panic`), built with zero external dependencies for instant hosting on GitHub Pages.
 
